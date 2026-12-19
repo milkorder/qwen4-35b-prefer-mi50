@@ -1,0 +1,15 @@
+# compiled binaries and intermediates
+qwen4-35b-prefer-mi50-bin
+q35e
+*.o
+*.s
+*.bc
+*.hipi
+*.out
+*-hip-amdgcn-*
+# logs and backups
+*.log
+*.bak*
+# editor / OS junk
+*~
+.DS_Store
